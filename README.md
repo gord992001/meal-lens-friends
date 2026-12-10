@@ -1,5 +1,7 @@
 # Meal Lens Friends｜餐盤筆記
 
+餐盤筆記用來記錄每天吃過的餐點。可以上傳照片或輸入文字，再依日期回顧餐點和熱量、蛋白質、脂肪等營養估算。
+
 Private source archive for the Cloudflare Worker serving Meal Lens Friends.
 
 - Production URL: https://meal-lens-friends.price-island-tw-1103.workers.dev/
